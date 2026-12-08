@@ -233,14 +233,14 @@
             村头大喇叭
           </span>
           <p class="text-slate-300 truncate">
-            <span class="text-amber-400 font-bold">【突发通报】</span>
-            副村长李帆与熊村长就“开黑谁来背锅”进行物理切磋，熊村长目前伤情稳定，并表示“下次还敢”。
+            <span class="text-amber-400 font-bold">【全村喜报】</span>
+            熊村长坑人现世报！副村长提桶替天行道实录曝光，被坑掉 25 分后看一遍血压立刻恢复正常！
           </p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
-          <a href="#entertainment" onclick="switchEntertainmentTab('zhanlang3')"
+          <a href="#punishment-video"
             class="px-2.5 py-0.5 rounded bg-rose-600 hover:bg-rose-500 text-white font-bold transition-colors whitespace-nowrap">
-            前往参战 🥊
+            直击名场面 💩
           </a>
           <button onclick="document.getElementById('village-broadcast').classList.add('hidden')"
             class="text-slate-500 hover:text-slate-200 p-0.5 transition-colors" title="关闭播报" aria-label="关闭播报">
@@ -281,6 +281,11 @@
             <a href="#intro"
               class="nav-link px-3.5 py-2 rounded-lg text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/50 transition-all">
               首页概览
+            </a>
+            <a href="#punishment-video"
+              class="nav-link px-3.5 py-2 rounded-lg text-sm font-semibold text-rose-400 hover:text-rose-300 hover:bg-rose-500/10 transition-all flex items-center gap-1.5 whitespace-nowrap">
+              <span>🔥 现世报</span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded bg-rose-600/30 border border-rose-500/40 text-rose-300 font-mono font-bold leading-none">NEW</span>
             </a>
             <a href="#village-court"
               class="nav-link px-3.5 py-2 rounded-lg text-sm font-semibold text-amber-400 hover:text-amber-300 hover:bg-amber-500/10 transition-all flex items-center gap-1.5">
@@ -355,6 +360,10 @@
       <div id="mobile-menu"
         class="hidden lg:hidden border-t border-slate-800 bg-obsidian/95 backdrop-blur-xl px-4 py-3 space-y-1.5">
         <a href="#intro" class="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-200 hover:bg-slate-800/70">首页概览</a>
+        <a href="#punishment-video" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-semibold text-rose-400 hover:bg-slate-800/70">
+          <span>🔥 村长现世报实录</span>
+          <span class="text-[10px] px-1.5 py-0.5 rounded bg-rose-600/30 border border-rose-500/40">HOT</span>
+        </a>
         <a href="#village-court" class="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-semibold text-amber-400 hover:bg-slate-800/70">
           <span>⚖️ 村委会战绩法庭</span>
           <span class="text-[10px] px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-500/40">NEW</span>
@@ -414,6 +423,10 @@
           <!-- Action Buttons + Quick Status Strip -->
           <div class="space-y-5">
             <div class="flex flex-wrap items-center gap-3">
+              <a href="#punishment-video"
+                class="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-extrabold tracking-wider text-obsidian bg-gradient-to-r from-amber-400 via-amber-500 to-rose-500 hover:brightness-110 btn-esports shadow-neon-red transition-all">
+                <span>🔥 村长现世报实录</span>
+              </a>
               <a href="#roster"
                 class="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-bold tracking-wider text-white bg-gradient-to-r from-rose-600 via-red-600 to-amber-600 hover:brightness-110 btn-esports shadow-neon-red transition-all">
                 <span>查看五人实时战绩</span>
@@ -483,6 +496,142 @@
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- Headline Punishment Video Section (Scheme 4: Village Bulletin Style) -->
+  <section id="punishment-video" class="scroll-mt-24 relative py-12 sm:py-14 bg-abyss/75 border-b border-slate-800/80 overflow-hidden">
+    <div class="absolute inset-0 bg-hud-grid mask-radial pointer-events-none z-0"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="hud-panel-hot hud-corners rounded-2xl p-5 sm:p-8 relative overflow-hidden">
+        <!-- Top Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6 pb-4 border-b border-rose-500/25">
+          <div class="space-y-1.5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded bg-rose-600/25 border border-rose-500/45 text-rose-300 text-xs font-bold">
+                🔥 全村喜报 · 大快人心
+              </span>
+              <span class="text-xs font-mono font-bold text-amber-400 tracking-widest uppercase">
+                VILLAGE JUSTICE // 替天行道现场实录
+              </span>
+            </div>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-white leading-tight">
+              熊村长坑人现世报！
+              <span class="bg-gradient-to-r from-amber-400 via-orange-400 to-rose-500 bg-clip-text text-transparent">
+                副村长提桶替天行道实录
+              </span>
+            </h2>
+          </div>
+
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-500/35 text-amber-300 text-xs font-mono font-bold self-start lg:self-auto shrink-0">
+            <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
+            <span>循环实录 · 10s 高能名场面</span>
+          </div>
+        </div>
+
+        <!-- 12-Col Responsive Body -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+          <!-- Left 5 Cols: 9:16 Vertical Video Frame -->
+          <div class="lg:col-span-5 flex flex-col items-center">
+            <div class="relative mx-auto w-full max-w-[290px] sm:max-w-[320px] aspect-[9/16] rounded-2xl overflow-hidden border-2 border-amber-500/50 shadow-neon-red bg-obsidian">
+              <video id="punishment-mp4" src="./assets/fucunzhang1.mp4" autoplay muted loop playsinline controls preload="metadata"
+                class="w-full h-full object-cover"></video>
+
+              <!-- Top-left Live Badge -->
+              <div class="absolute top-3 left-3 z-20 pointer-events-none inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian/85 border border-rose-500/50 text-[11px] font-mono font-bold text-rose-300 backdrop-blur-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-rose-500 animate-pulse"></span>
+                <span>● LIVE 现场实录</span>
+              </div>
+
+              <!-- Floating Cheer Particles Container -->
+              <div id="punishment-float-container" class="absolute inset-0 z-30 pointer-events-none overflow-hidden"></div>
+            </div>
+
+            <!-- Lightweight Quick Controls Under Frame -->
+            <div class="mt-3 flex items-center justify-between gap-2 w-full max-w-[290px] sm:max-w-[320px]">
+              <button id="punishment-mute-btn" type="button" onclick="togglePunishmentMute()"
+                class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-amber-500/15 hover:bg-amber-500/30 border border-amber-500/40 text-amber-300 text-xs font-bold transition-all active:scale-95">
+                <span class="punishment-mute-label">🔊 点击开启原声</span>
+              </button>
+              <button type="button" onclick="replayPunishmentVideo()"
+                class="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-xs font-bold transition-all active:scale-95">
+                <span>🔁 重头再看</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right 7 Cols: Scheme 4 Copy & Interactive Cheer Panel -->
+          <div class="lg:col-span-7 space-y-5">
+            <!-- Subhead Highlight Bar -->
+            <div class="px-4 py-3 rounded-xl bg-gradient-to-r from-rose-950/80 via-obsidian/90 to-amber-950/60 border-l-4 border-amber-400 text-amber-300 text-sm sm:text-base font-extrabold">
+              让你 0-16 甩锅！让你抢圣剑！全村最解气名场面限时循环播放！
+            </div>
+
+            <!-- Main Story Copy Card -->
+            <div class="hud-panel rounded-xl p-5 space-y-3">
+              <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
+                出来混迟早要还，坑了全村这么多把天梯，熊村长终于迎来了他的宿命时刻！面对副村长亲手奉上的“黄金大礼包”，熊村长当场破防。
+              </p>
+              <div class="p-3.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-xs sm:text-sm text-emerald-200 leading-relaxed">
+                💡 温馨提示：<strong class="text-emerald-300">每次被熊村长坑掉 25 分后观看本视频，血压可立刻恢复正常。</strong>
+              </div>
+            </div>
+
+            <!-- 3-Column Cast Tags -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div class="bg-obsidian/80 border border-slate-800 rounded-xl px-3.5 py-2.5">
+                <div class="text-[11px] font-mono text-slate-400">替天行道</div>
+                <div class="text-sm font-black text-amber-400 mt-0.5">副村长 · 李帆</div>
+              </div>
+              <div class="bg-obsidian/80 border border-slate-800 rounded-xl px-3.5 py-2.5">
+                <div class="text-[11px] font-mono text-slate-400">现世报担当</div>
+                <div class="text-sm font-black text-rose-400 mt-0.5">熊村长 · 熊泽</div>
+              </div>
+              <div class="bg-obsidian/80 border border-slate-800 rounded-xl px-3.5 py-2.5">
+                <div class="text-[11px] font-mono text-slate-400">围观群众</div>
+                <div class="text-sm font-black text-slate-100 mt-0.5">全体被坑村民</div>
+              </div>
+            </div>
+
+            <!-- Interactive Cheer Counter & Action Buttons -->
+            <div class="hud-panel rounded-xl p-4 sm:p-5 space-y-4">
+              <div class="grid grid-cols-2 gap-3">
+                <div class="bg-obsidian/85 border border-slate-800 rounded-lg p-3">
+                  <div class="text-xs text-slate-400 flex items-center justify-between">
+                    <span>全村累计叫好</span>
+                    <span class="text-[10px] font-mono font-bold text-rose-400 bg-rose-500/15 px-1.5 py-0.5 rounded">LIVE</span>
+                  </div>
+                  <div id="punishment-cheer-count" class="mt-1 text-2xl sm:text-3xl font-black font-display bg-gradient-to-r from-amber-400 to-rose-400 bg-clip-text text-transparent">
+                    8,888
+                  </div>
+                </div>
+                <div class="bg-obsidian/85 border border-slate-800 rounded-lg p-3">
+                  <div class="text-xs text-slate-400">您本次拍手叫好</div>
+                  <div id="punishment-session-cheers" class="mt-1 text-2xl sm:text-3xl font-black font-display text-white">
+                    0
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2.5">
+                <button type="button" onclick="cheerPunishmentVideo()"
+                  class="inline-flex items-center justify-center gap-2 px-5 py-3 text-xs sm:text-sm font-extrabold tracking-wider text-white bg-gradient-to-r from-rose-600 via-red-600 to-amber-600 hover:brightness-110 btn-esports shadow-neon-red transition-all active:scale-95">
+                  <span>👏 拍手叫好 (+1)</span>
+                </button>
+                <button id="punishment-mute-btn-secondary" type="button" onclick="togglePunishmentMute()"
+                  class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-lg bg-amber-500/15 hover:bg-amber-500/30 border border-amber-500/40 text-amber-300 text-xs sm:text-sm font-bold transition-all active:scale-95">
+                  <span class="punishment-mute-label-short">🔊 开启原声</span>
+                </button>
+                <button type="button" onclick="copyPunishmentReport()"
+                  class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-xs sm:text-sm font-bold transition-all active:scale-95">
+                  <span>📋 转发喜报发群</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -2841,7 +2990,121 @@
       }, 2500);
     }
 
+    // ==========================================
+    // Headline Punishment Video Logic
+    // ==========================================
+    const PUNISHMENT_CHEER_KEY = 'xkc_punishment_cheers';
+    const PUNISHMENT_CHEER_QUOTES = [
+      '👏 大快人心！血压 -20！',
+      '💩 让你 0-16 甩锅！',
+      '🪣 李副村长干得漂亮！',
+      '🎉 掉的 25 分值回票价！',
+      '🔥 黄金大礼包精准命中！',
+      '🫡 替天行道，全村点赞！',
+      '😭 熊村长：这波真洗不白了'
+    ];
+    let punishmentSessionCheers = 0;
+
+    function syncPunishmentMuteUI() {
+      const video = document.getElementById('punishment-mp4');
+      if (!video) return;
+      const isMuted = video.muted || video.volume === 0;
+      document.querySelectorAll('.punishment-mute-label').forEach(el => {
+        el.textContent = isMuted ? '🔊 点击开启原声' : '🔇 静音播放';
+      });
+      document.querySelectorAll('.punishment-mute-label-short').forEach(el => {
+        el.textContent = isMuted ? '🔊 开启原声' : '🔇 静音播放';
+      });
+    }
+
+    function initPunishmentVideo() {
+      const stored = parseInt(localStorage.getItem(PUNISHMENT_CHEER_KEY) || '8888', 10);
+      const total = Number.isNaN(stored) ? 8888 : stored;
+      const totalEl = document.getElementById('punishment-cheer-count');
+      const sessionEl = document.getElementById('punishment-session-cheers');
+      if (totalEl) totalEl.textContent = total.toLocaleString();
+      if (sessionEl) sessionEl.textContent = punishmentSessionCheers.toLocaleString();
+
+      const video = document.getElementById('punishment-mp4');
+      if (video) {
+        video.addEventListener('volumechange', syncPunishmentMuteUI);
+        syncPunishmentMuteUI();
+      }
+    }
+
+    function togglePunishmentMute() {
+      const video = document.getElementById('punishment-mp4');
+      if (!video) return;
+      if (video.muted || video.volume === 0) {
+        video.muted = false;
+        video.volume = 1;
+        const playPromise = video.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(() => {});
+        }
+        showToast('🔊 已开启现场原声！');
+      } else {
+        video.muted = true;
+        showToast('🔇 已切换为静音播放');
+      }
+      syncPunishmentMuteUI();
+    }
+
+    function replayPunishmentVideo() {
+      const video = document.getElementById('punishment-mp4');
+      if (!video) return;
+      video.currentTime = 0;
+      const playPromise = video.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {});
+      }
+      showToast('🔁 名场面已从头重播！');
+    }
+
+    function cheerPunishmentVideo() {
+      const stored = parseInt(localStorage.getItem(PUNISHMENT_CHEER_KEY) || '8888', 10);
+      const total = (Number.isNaN(stored) ? 8888 : stored) + 1;
+      localStorage.setItem(PUNISHMENT_CHEER_KEY, total);
+      punishmentSessionCheers++;
+
+      const totalEl = document.getElementById('punishment-cheer-count');
+      const sessionEl = document.getElementById('punishment-session-cheers');
+      if (totalEl) totalEl.textContent = total.toLocaleString();
+      if (sessionEl) sessionEl.textContent = punishmentSessionCheers.toLocaleString();
+
+      const floatContainer = document.getElementById('punishment-float-container');
+      if (floatContainer) {
+        const el = document.createElement('div');
+        el.className = 'floating-particle font-black text-xs sm:text-sm select-none whitespace-nowrap text-amber-300 drop-shadow-[0_2px_8px_rgba(244,63,94,0.9)]';
+        el.textContent = PUNISHMENT_CHEER_QUOTES[Math.floor(Math.random() * PUNISHMENT_CHEER_QUOTES.length)];
+        el.style.left = `${20 + Math.random() * 60}%`;
+        el.style.top = `${35 + Math.random() * 40}%`;
+        el.style.setProperty('--rot', `${(Math.random() * 24 - 12).toFixed(1)}deg`);
+        floatContainer.appendChild(el);
+        setTimeout(() => el.remove(), 800);
+      }
+
+      if (punishmentSessionCheers === 1 || punishmentSessionCheers % 10 === 0) {
+        showToast(`👏 大快人心！已为副村长替天行道鼓掌 ${punishmentSessionCheers} 次！`);
+      }
+    }
+
+    function copyPunishmentReport() {
+      const stored = parseInt(localStorage.getItem(PUNISHMENT_CHEER_KEY) || '8888', 10);
+      const total = Number.isNaN(stored) ? 8888 : stored;
+      const reportText = `【熊坑村全村喜报】\n熊村长坑人现世报！副村长提桶替天行道实录曝光，全村已累计拍手叫好 ${total.toLocaleString()} 次！\n每次被熊村长坑掉 25 分后看一遍，血压立刻恢复正常：www.bbbkb.com`;
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(reportText).then(() => {
+          showToast('📋 全村喜报已复制！快发到开黑群围观！');
+        }).catch(() => prompt('请手动复制喜报：', reportText));
+      } else {
+        prompt('请手动复制喜报：', reportText);
+      }
+    }
+
     window.addEventListener('DOMContentLoaded', () => {
+      initPunishmentVideo();
       initVoteWidget();
       initLiveStatus();
       initCheerWidget();
